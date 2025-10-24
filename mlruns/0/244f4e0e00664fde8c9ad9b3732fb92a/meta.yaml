@@ -1,0 +1,14 @@
+artifact_uri: mlflow-artifacts:/0/244f4e0e00664fde8c9ad9b3732fb92a/artifacts
+end_time: 1761213517389
+entry_point_name: ''
+experiment_id: '0'
+lifecycle_stage: active
+run_id: 244f4e0e00664fde8c9ad9b3732fb92a
+run_name: amusing-quail-202
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1761213514270
+status: 3
+tags: []
+user_id: Sumit Singh

@@ -1,0 +1,14 @@
+artifact_uri: mlflow-artifacts:/325098556562802638/c26ec2abb61147779d1c85ab9796fbf5/artifacts
+end_time: 1761283920233
+entry_point_name: ''
+experiment_id: '325098556562802638'
+lifecycle_stage: active
+run_id: c26ec2abb61147779d1c85ab9796fbf5
+run_name: merciful-robin-617
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1761283881852
+status: 3
+tags: []
+user_id: Sumit Singh

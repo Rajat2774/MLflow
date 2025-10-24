@@ -1,0 +1,14 @@
+artifact_uri: mlflow-artifacts:/325098556562802638/d4ddd471b4c44cc49e288116be98ae3b/artifacts
+end_time: 1761215491056
+entry_point_name: ''
+experiment_id: '325098556562802638'
+lifecycle_stage: active
+run_id: d4ddd471b4c44cc49e288116be98ae3b
+run_name: enthused-gnu-106
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1761215459795
+status: 3
+tags: []
+user_id: Sumit Singh

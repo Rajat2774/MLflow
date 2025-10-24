@@ -1,0 +1,14 @@
+artifact_uri: mlflow-artifacts:/325098556562802638/524a4b5181d94afa8b9117163d71db51/artifacts
+end_time: 1761215410611
+entry_point_name: ''
+experiment_id: '325098556562802638'
+lifecycle_stage: active
+run_id: 524a4b5181d94afa8b9117163d71db51
+run_name: gaudy-ox-826
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1761215409093
+status: 4
+tags: []
+user_id: Sumit Singh
